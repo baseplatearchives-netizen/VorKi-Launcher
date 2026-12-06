@@ -2,7 +2,9 @@
 
 A modern Minecraft: Java Edition launcher for Android.
 
-VorKi Launcher is an unofficial, community-developed modification based on "Zalith Launcher 2" (https://github.com/ZalithLauncher/ZalithLauncher2).
+VorKi Launcher is an unofficial, community-developed modification based on [Zalith Launcher 2](https://github.com/ZalithLauncher/ZalithLauncher2).
+
+**Unofficial Modified Version.** VorKi is an independent community project and is not an official Zalith Launcher 2 release.
 
 Our goal is to provide a modern, customizable and user-friendly Minecraft Java experience on Android.
 
@@ -32,7 +34,7 @@ All original contributors retain their respective credits and copyrights.
 
 ⚖️ License
 
-This project follows the GPL-3.0 license and applicable additional terms inherited from Zalith Launcher 2.
+This project follows the GPL-3.0 license and applicable additional terms inherited from Zalith Launcher 2. Original copyright notices must be retained, and the original project's proprietary User Agreement and Privacy Policy must not be copied or bundled.
 
 See the original repository for license information.
 
