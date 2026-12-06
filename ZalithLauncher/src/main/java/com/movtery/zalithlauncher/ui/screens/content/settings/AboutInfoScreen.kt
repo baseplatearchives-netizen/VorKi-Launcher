@@ -115,11 +115,11 @@ fun AboutInfoScreen(
                             style = MaterialTheme.typography.headlineSmall
                         )
                         Text(
-                            text = "Unofficial Modified Version",
+                            text = stringResource(R.string.vorki_unofficial_notice),
                             style = MaterialTheme.typography.labelLarge
                         )
                         Text(
-                            text = "A community-made launcher based on Zalith Launcher 2.",
+                            text = stringResource(R.string.vorki_about_description),
                             style = MaterialTheme.typography.bodySmall
                         )
                     }
