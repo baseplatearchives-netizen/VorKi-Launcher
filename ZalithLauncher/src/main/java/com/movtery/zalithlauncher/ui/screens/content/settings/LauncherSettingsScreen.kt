@@ -153,6 +153,30 @@ fun LauncherSettingsScreen(
             isVisible = isVisible
         ) {
             AnimatedItem { ctx ->
+                Surface(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .animated(ctx),
+                    color = MaterialTheme.colorScheme.primaryContainer,
+                    contentColor = MaterialTheme.colorScheme.onPrimaryContainer
+                ) {
+                    Column(
+                        modifier = Modifier.padding(horizontal = 18.dp, vertical = 16.dp),
+                        verticalArrangement = Arrangement.spacedBy(4.dp)
+                    ) {
+                        Text(
+                            text = "VORKI LAUNCHER",
+                            style = MaterialTheme.typography.titleMedium
+                        )
+                        Text(
+                            text = "Personalize your Minecraft Java experience.",
+                            style = MaterialTheme.typography.bodyMedium
+                        )
+                    }
+                }
+            }
+
+            AnimatedItem { ctx ->
                 SettingsCardColumn(
                     modifier = Modifier
                         .fillMaxWidth()
