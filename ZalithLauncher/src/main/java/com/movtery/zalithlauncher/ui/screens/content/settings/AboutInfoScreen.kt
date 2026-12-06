@@ -98,6 +98,35 @@ fun AboutInfoScreen(
             contentPadding = PaddingValues(all = 12.dp)
         ) {
             animatedItem { ctx ->
+                Surface(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .animated(ctx),
+                    color = MaterialTheme.colorScheme.primaryContainer,
+                    contentColor = MaterialTheme.colorScheme.onPrimaryContainer,
+                    shape = MaterialTheme.shapes.extraLarge
+                ) {
+                    Column(
+                        modifier = Modifier.padding(horizontal = 20.dp, vertical = 18.dp),
+                        verticalArrangement = Arrangement.spacedBy(6.dp)
+                    ) {
+                        Text(
+                            text = "VORKI LAUNCHER",
+                            style = MaterialTheme.typography.headlineSmall
+                        )
+                        Text(
+                            text = "Unofficial Modified Version",
+                            style = MaterialTheme.typography.labelLarge
+                        )
+                        Text(
+                            text = "A community-made launcher based on Zalith Launcher 2.",
+                            style = MaterialTheme.typography.bodySmall
+                        )
+                    }
+                }
+            }
+
+            animatedItem { ctx ->
                 ChunkLayout(
                     modifier = Modifier.animated(ctx),
                     title = stringResource(R.string.about_launcher_title)
