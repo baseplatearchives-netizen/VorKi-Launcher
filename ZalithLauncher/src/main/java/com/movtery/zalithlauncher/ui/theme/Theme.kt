@@ -631,7 +631,7 @@ fun ZalithLauncherTheme(
                 ColorThemeType.VERDANTFIELD -> verdantFieldDark
                 ColorThemeType.URBAN_ASH -> urbanAshDark
                 ColorThemeType.VERDANT_DAWN -> verdantDawnDark
-                ColorThemeType.CUSTOM -> customDark(
+                ColorThemeType.CUSTOM, ColorThemeType.DYNAMIC -> customDark(
                     color = customColor,
                     style = customPaletteStyle
                 )
@@ -646,7 +646,7 @@ fun ZalithLauncherTheme(
                 ColorThemeType.VERDANTFIELD -> verdantFieldLight
                 ColorThemeType.URBAN_ASH -> urbanAshLight
                 ColorThemeType.VERDANT_DAWN -> verdantDawnLight
-                ColorThemeType.CUSTOM -> customLight(
+                ColorThemeType.CUSTOM, ColorThemeType.DYNAMIC -> customLight(
                     color = customColor,
                     style = customPaletteStyle
                 )
