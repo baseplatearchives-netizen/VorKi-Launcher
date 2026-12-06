@@ -1553,4 +1553,5 @@
     <string name="vorki_brand_subtitle">Seu hub de Minecraft Java</string>
     <string name="vorki_unofficial_notice">Versão modificada não oficial</string>
     <string name="vorki_about_description">Um launcher feito pela comunidade com base no Zalith Launcher 2.</string>
+    <string name="vorki_settings_description">Personalize sua experiência com Minecraft Java.</string>
 </resources>
