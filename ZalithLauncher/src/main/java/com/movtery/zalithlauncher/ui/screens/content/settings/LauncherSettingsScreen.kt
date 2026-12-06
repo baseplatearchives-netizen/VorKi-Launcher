@@ -169,7 +169,7 @@ fun LauncherSettingsScreen(
                             style = MaterialTheme.typography.titleMedium
                         )
                         Text(
-                            text = "Personalize your Minecraft Java experience.",
+                            text = stringResource(R.string.vorki_settings_description),
                             style = MaterialTheme.typography.bodyMedium
                         )
                     }
