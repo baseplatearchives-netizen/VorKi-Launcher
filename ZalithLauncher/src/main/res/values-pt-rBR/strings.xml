@@ -1550,4 +1550,7 @@
     <string name="settings_renderer_sfpew_plugin_layer_title">Camada de compatibilidade SFPEW (plugins de renderização)</string>
     <string name="settings_renderer_sfpew_plugin_layer_summary">Adiciona SimpleFPEWrapper ao renderizador plugins sem suporte a pipeline de função fixa para renderização legado da OpenGL 1.x/2.1</string>
     <string name="generic_retry">Tentar novamente</string>
+    <string name="vorki_brand_subtitle">Seu hub de Minecraft Java</string>
+    <string name="vorki_unofficial_notice">Versão modificada não oficial</string>
+    <string name="vorki_about_description">Um launcher feito pela comunidade com base no Zalith Launcher 2.</string>
 </resources>
