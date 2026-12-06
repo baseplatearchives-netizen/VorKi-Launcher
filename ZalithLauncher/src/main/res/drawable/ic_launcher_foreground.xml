@@ -13,18 +13,18 @@
       <path
           android:pathData="M960,1858l-778,-449l0,-898l778,449z"
           android:strokeWidth="3"
-          android:fillColor="#FFCD30"
-          android:strokeColor="#FFCD30"/>
+          android:fillColor="#8B5CF6"
+          android:strokeColor="#8B5CF6"/>
       <path
           android:pathData="M960,1858l0,-898l778,-449l0,898z"
           android:strokeWidth="3"
-          android:fillColor="#BB7300"
-          android:strokeColor="#BB7300"/>
+          android:fillColor="#5B21B6"
+          android:strokeColor="#5B21B6"/>
       <path
           android:pathData="M182,511l778,449l778,-449l-778,-450z"
           android:strokeWidth="3"
-          android:fillColor="#FFF29A"
-          android:strokeColor="#FFF29A"/>
+          android:fillColor="#DDD6FE"
+          android:strokeColor="#DDD6FE"/>
       <path
           android:pathData="M960,409.7C942.7,409.7 925.5,414.1 910,423.1L520,648.2C489.1,666.1 470,699.1 470,734.8L470,1185.2C470,1220.9 489.1,1253.9 520,1271.8L910,1496.9C925.5,1505.9 942.7,1510.3 960,1510.3C977.3,1510.3 994.5,1505.9 1010,1496.9L1400,1271.8C1430.9,1253.9 1450,1220.9 1450,1185.2L1450,734.8C1450,699.1 1430.9,666.1 1400,648.2L1010,423.1C994.5,414.1 977.3,409.7 960,409.7Z"
           android:strokeWidth="3"
