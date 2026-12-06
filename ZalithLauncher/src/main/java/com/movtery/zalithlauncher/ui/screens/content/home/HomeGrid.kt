@@ -230,12 +230,12 @@ fun HomeGrid(
                             color = MaterialTheme.colorScheme.primary
                         )
                         Text(
-                            text = "Your Minecraft Java hub",
+                            text = stringResource(R.string.vorki_brand_subtitle),
                             style = MaterialTheme.typography.bodySmall,
                             color = MaterialTheme.colorScheme.onSurfaceVariant
                         )
                         Text(
-                            text = "Unofficial Modified Version",
+                            text = stringResource(R.string.vorki_unofficial_notice),
                             style = MaterialTheme.typography.labelSmall,
                             color = MaterialTheme.colorScheme.onSurfaceVariant
                         )
