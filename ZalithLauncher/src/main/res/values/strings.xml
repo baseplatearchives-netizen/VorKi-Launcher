@@ -3250,4 +3250,6 @@
     <string name="vorki_about_description">A community-made launcher based on Zalith Launcher 2.</string>
 <!-- Description in the VorKi launcher settings header -->
     <string name="vorki_settings_description">Personalize your Minecraft Java experience.</string>
+    <!-- Description identifying the original author of the upstream launcher -->
+    <string name="vorki_upstream_author_text">Original author of the upstream Zalith Launcher 2 project</string>
 </resources>
